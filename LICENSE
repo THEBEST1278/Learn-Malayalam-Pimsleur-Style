@@ -12,7 +12,5 @@ the same license.
 
 Full license text: https://creativecommons.org/licenses/by-sa/4.0/legalcode
 
-The songs are traditional nursery rhymes (मछली जल की रानी है, आलू-कचालू) or written for this course;
-सारे जहाँ से अच्छा is by Muhammad Iqbal (1904) and the couplets are by Kabir (15th century), both in the
-public domain. Psalm 23 is quoted from the old Malayalam Bible (Malayalam O.V.), a translation more than a century
-old that is widely treated as public domain; see docs/REVIEW.md.
+The songs (പല, പാല; കാക്കേ കാക്കേ കൂടെവിടെ; മാവേലി നാടു വാണീടും കാലം; ഓമനത്തിങ്കൾ കിടാവോ; ദൈവം എന്റെ ഇടയൻ) are traditional,
+old enough to be free to use, or written for this course; app/songs.js says which.
