@@ -921,3 +921,29 @@ return {
   "ഹർത്താൽ": L("a strike when everything closes", ["strike"]),
 };
 })();
+
+// Words of the short texts (texts.js).
+Object.assign(window.LEXICON, {
+  "തുറന്നു": { en: "open, opened", match: ["open"] },
+  "മക്കളുണ്ട്": { en: "there are children", match: ["children"] },
+  "ബസ്സിലാണ്": { en: "(I'm) on the bus", match: ["on the bus"] },
+  "കഫേയിൽ": { en: "at the café", match: ["at the café"] },
+  "ബ്രെഡ്": { en: "bread", match: ["bread"] },
+  "പാൽ": { en: "milk", match: ["milk"] },
+  "വാങ്ങണ്ട": { en: "don't buy", match: ["don't buy"] },
+  "കോഴിക്കോട്ടാണ്": { en: "(I'm) in Kozhikode", match: ["in kozhikode"] },
+  "മ്യൂസിയത്തിൽ": { en: "to the museum", match: ["the museum"] },
+  "മോനേ": { en: "dear, my child", match: ["dear"] },
+  "എങ്ങനെയുണ്ട്": { en: "how is it?", match: ["how"] },
+  "പറഞ്ഞു": { en: "said", match: ["said"] },
+  "പനിയുണ്ട്": { en: "there is a fever", match: ["fever"] },
+  "എന്ന്": { en: "that (she said that…)", match: [] },
+  "കുടിക്കണം": { en: "should drink", match: ["drink"] },
+  "ഉറങ്ങണം": { en: "should sleep", match: ["sleep"] },
+  "പോകണ്ട": { en: "don't go", match: ["don't go"] },
+  "നിനക്കുവേണ്ടി": { en: "for you", match: ["for you"] },
+  "അവൾ": { en: "she", match: ["she"] },
+  "അവൾക്ക്": { en: "to her", match: [] },
+  "പേടിയായി": { en: "was worried, was afraid", match: ["was", "worried"] },
+  "പേഴ്സാണോ": { en: "is it a purse?", match: [] },
+});

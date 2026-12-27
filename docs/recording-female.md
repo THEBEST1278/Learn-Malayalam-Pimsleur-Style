@@ -1,6 +1,6 @@
 # Phrases to record: female voice
 
-For a woman: these are the forms a woman says. 0 of 918 recorded so far.
+For a woman: these are the forms a woman says. 0 of 950 recorded so far.
 
 How to record: a quiet room, phone about a hand's width from your mouth, normal everyday speed. Say each phrase once, the way you would in real life. Leave about half a second of silence before and after.
 
@@ -1108,3 +1108,40 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `534b470616` | ന്ന | nna | name of ന്ന (letter) |  |
 | `03a9d78556` | ക്ഷ | ksha | name of ക്ഷ (letter) |  |
 | `a7ad561d9f` | പക്ഷേ | pakshē | example for ക്ഷ: but |  |
+
+## Short texts
+
+| File name | Malayalam | Pronunciation | Meaning | Recorded |
+|---|---|---|---|---|
+| `a0d97c989c` | തുറന്നു | thuRannu | Signs in town: Open |  |
+| `b44b9a3435` | ഇന്ന് അടച്ചു | innŭ aTacchu | Signs in town: Closed today |  |
+| `c086957a9f` | പുറത്തേക്കുള്ള വഴി | puRatthēkkuLLa vazhi | Signs in town: Exit |  |
+| `d3a5195c55` | ടോയ്‌ലറ്റ് | Tōylattŭ | Signs in town: Toilet |  |
+| `a9ed7b76e1` | മെഡിക്കൽ ഷോപ്പ് | meDikkal shōppŭ | Signs in town: Pharmacy |  |
+| `e1554914d6` | നമസ്കാരം! എന്റെ പേര് മീര. | namaskāram! ente pērŭ mīra. | Meera introduces herself: Hello! My name is Meera. |  |
+| `552d7b3fa5` | ഞാൻ കൊച്ചിയിലാണ് താമസം. | nyān kocchiyilāNŭ thāmasam. | Meera introduces herself: I live in Kochi. |  |
+| `46b47bbce7` | എനിക്ക് മുപ്പത് വയസ്സായി, ഞാൻ ടീച്ചറാണ്. | enikkŭ muppathŭ vayassāyi, nyān TīcchaRāNŭ. | Meera introduces herself: I'm thirty, and I'm a teacher. |  |
+| `dd34c172b0` | എന്റെ കല്യാണം കഴിഞ്ഞു, എനിക്ക് രണ്ട് മക്കളുണ്ട്. | ente kalyāNam kazhinnyu, enikkŭ raNDŭ makkaLuNDŭ. | Meera introduces herself: I'm married and I have two children. |  |
+| `b2cf989aba` | ചന്തയിൽ പോകുമോ? | chanthayil pōkumō? | A shopping list: Please go to the market. |  |
+| `9f845c29f9` | നമുക്ക് ബ്രെഡ്, പാൽ, മുട്ട വേണം. | namukkŭ breDŭ, pāl, muTTa vēNam. | A shopping list: We need bread, milk and eggs. |  |
+| `7c9dd66b25` | ഒരു കിലോ തക്കാളി വേണം. | oru kilō thakkāLi vēNam. | A shopping list: And a kilo of tomatoes. |  |
+| `de3113705c` | മീൻ വാങ്ങണ്ട, വില കൂടുതലാണ്. | mīn vāngaNDa, vila kūTuthalāNŭ. | A shopping list: Don't buy fish: it's too expensive. |  |
+| `b8e3b0bc5c` | നന്ദി! വൈകുന്നേരം കാണാം. | nandi! vaikunnēram kāNām. | A shopping list: Thank you! See you this evening. |  |
+| `466332a4e0` | ഹലോ! ഞാൻ ഇപ്പോൾ കോഴിക്കോട്ടാണ്. | halō! nyān ippōL kōzhikkōTTāNŭ. | A message from Kozhikode: Hi! I'm in Kozhikode now. |  |
+| `f03a4712cb` | ഞാൻ ഇവിടെ ആദ്യമായാണ്. എന്തു ഭംഗി! | nyān iviTe ādyamāyāNŭ. enthu bhangi! | A message from Kozhikode: This is my first time here, and it's very beautiful. |  |
+| `a6d4a62df3` | ഇന്നലെ ഞാൻ മ്യൂസിയത്തിൽ പോയി. | innale nyān myūsiyatthil pōyi. | A message from Kozhikode: Yesterday I went to the museum. |  |
+| `8b897546ec` | ഭക്ഷണത്തിന് നല്ല രുചിയുണ്ട്, വില കുറവാണ്. | bhakshaNatthinŭ nalla ruchiyuNDŭ, vila kuRavāNŭ. | A message from Kozhikode: The food is very good, and it's cheap. |  |
+| `c654120cad` | നാളെ മഴ പെയ്യും, അതുകൊണ്ട് ഞാൻ ഹോട്ടലിലാണ്. | nāLe mazha peyyum, athukoNDŭ nyān hōTTalilāNŭ. | A message from Kozhikode: Tomorrow it will rain, so I'm staying at the hotel. |  |
+| `54e85b8356` | നിന്നെ കാണാൻ തോന്നുന്നു! | ninne kāNān thōnnunnu! | A message from Kozhikode: I miss you! |  |
+| `f63659c031` | ഹലോ മോനേ! ഇന്ന് എങ്ങനെയുണ്ട്? | halō mōnē! innŭ enganeyuNDŭ? | A message from Grandma: Hello, my dear! How are you today? |  |
+| `80b5f37434` | അമ്മ പറഞ്ഞു, പനിയുണ്ട് എന്ന്. | amma paRannyu, paniyuNDŭ ennŭ. | A message from Grandma: Your mum says you have a fever. |  |
+| `a0059b464e` | ചായ കുടിക്കണം, നന്നായി ഉറങ്ങണം. | chāya kuTikkaNam, nannāyi uRangaNam. | A message from Grandma: Drink tea and sleep a lot. |  |
+| `22a94b009d` | നാളെ ജോലിക്ക് പോകണ്ട. | nāLe jōlikkŭ pōkaNDa. | A message from Grandma: Don't go to work tomorrow. |  |
+| `e49df9d320` | ഞാൻ നിനക്കുവേണ്ടി പ്രാർത്ഥിക്കാം. | nyān ninakkuvēNDi prārtthikkām. | A message from Grandma: I'm praying for you. |  |
+| `aaf2eefeb8` | വേഗം സുഖമാകട്ടെ! ദൈവം അനുഗ്രഹിക്കട്ടെ! | vēgam sukhamākaTTe! daivam anugrahikkaTTe! | A message from Grandma: Get well soon. God bless you! |  |
+| `c22c05f64a` | ഒരു ദിവസം ആശ ചന്തയിൽ പോയി. | oru divasam āsha chanthayil pōyi. | The lost wallet: One day Asha went to the market. |  |
+| `b0df5c24cc` | പെട്ടെന്ന് അവൾ പറഞ്ഞു: "എന്റെ പേഴ്സ് എവിടെയാ?" | peTTennŭ avaL paRannyu: "ente pērsŭ eviTeyā?" | The lost wallet: Suddenly she said: “Where is my wallet?” |  |
+| `4e4d421548` | അവൾക്ക് പേടിയായി. | avaLkkŭ pēTiyāyi. | The lost wallet: She was very worried. |  |
+| `099b19f6ec` | ഒരാൾ പറഞ്ഞു: "ഇത് നിങ്ങളുടെ പേഴ്സാണോ?" | orāL paRannyu: "ithŭ ningaLuTe pērsāNō?" | The lost wallet: A man said: “Is this your wallet?” |  |
+| `4d2da31301` | "അതെ! നന്ദി!" ആശ പറഞ്ഞു. | "athe! nandi!" āsha paRannyu. | The lost wallet: “Yes! Thank you!” said Asha. |  |
+| `369fc1ec6b` | അവസാനം അവൾക്ക് സന്തോഷമായി. "ദൈവത്തിന് നന്ദി!" | avasānam avaLkkŭ santhōshamāyi. "daivatthinŭ nandi!" | The lost wallet: In the end she was happy. “Thank God!” |  |

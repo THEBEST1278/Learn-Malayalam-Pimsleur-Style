@@ -1,6 +1,6 @@
 # Phrases to record: male voice
 
-For a man: these are the forms a man says. 0 of 918 recorded so far.
+For a man: these are the forms a man says. 0 of 934 recorded so far.
 
 How to record: a quiet room, phone about a hand's width from your mouth, normal everyday speed. Say each phrase once, the way you would in real life. Leave about half a second of silence before and after.
 
@@ -1108,3 +1108,24 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `534b470616` | ന്ന | nna | name of ന്ന (letter) |  |
 | `03a9d78556` | ക്ഷ | ksha | name of ക്ഷ (letter) |  |
 | `a7ad561d9f` | പക്ഷേ | pakshē | example for ക്ഷ: but |  |
+
+## Short texts
+
+| File name | Malayalam | Pronunciation | Meaning | Recorded |
+|---|---|---|---|---|
+| `a0d97c989c` | തുറന്നു | thuRannu | Signs in town: Open |  |
+| `b44b9a3435` | ഇന്ന് അടച്ചു | innŭ aTacchu | Signs in town: Closed today |  |
+| `c086957a9f` | പുറത്തേക്കുള്ള വഴി | puRatthēkkuLLa vazhi | Signs in town: Exit |  |
+| `d3a5195c55` | ടോയ്‌ലറ്റ് | Tōylattŭ | Signs in town: Toilet |  |
+| `a9ed7b76e1` | മെഡിക്കൽ ഷോപ്പ് | meDikkal shōppŭ | Signs in town: Pharmacy |  |
+| `588b3a992a` | ഹലോ! ക്ഷമിക്കണം, ഞാൻ വൈകി. | halō! kshamikkaNam, nyān vaiki. | A friend who's late: Hi! Sorry, I'm late. |  |
+| `cdbb3b556d` | നല്ല മഴ പെയ്യുന്നു. | nalla mazha peyyunnu. | A friend who's late: It's raining a lot. |  |
+| `2659da15d7` | ഞാൻ ബസ്സിലാണ്. | nyān bassilāNŭ. | A friend who's late: I'm on the bus. |  |
+| `b5309b6f70` | പത്ത് മിനിറ്റിൽ ഞാൻ കഫേയിൽ വരും. | patthŭ minittil nyān kafēyil varum. | A friend who's late: I'll be at the café in ten minutes. |  |
+| `c2c42b44de` | എനിക്ക് നന്നായി വിശക്കുന്നു! കാണാം! | enikkŭ nannāyi vishakkunnu! kāNām! | A friend who's late: I'm very hungry! See you soon! |  |
+| `c22c05f64a` | ഒരു ദിവസം ആശ ചന്തയിൽ പോയി. | oru divasam āsha chanthayil pōyi. | The lost wallet: One day Asha went to the market. |  |
+| `b0df5c24cc` | പെട്ടെന്ന് അവൾ പറഞ്ഞു: "എന്റെ പേഴ്സ് എവിടെയാ?" | peTTennŭ avaL paRannyu: "ente pērsŭ eviTeyā?" | The lost wallet: Suddenly she said: “Where is my wallet?” |  |
+| `4e4d421548` | അവൾക്ക് പേടിയായി. | avaLkkŭ pēTiyāyi. | The lost wallet: She was very worried. |  |
+| `099b19f6ec` | ഒരാൾ പറഞ്ഞു: "ഇത് നിങ്ങളുടെ പേഴ്സാണോ?" | orāL paRannyu: "ithŭ ningaLuTe pērsāNō?" | The lost wallet: A man said: “Is this your wallet?” |  |
+| `4d2da31301` | "അതെ! നന്ദി!" ആശ പറഞ്ഞു. | "athe! nandi!" āsha paRannyu. | The lost wallet: “Yes! Thank you!” said Asha. |  |
+| `369fc1ec6b` | അവസാനം അവൾക്ക് സന്തോഷമായി. "ദൈവത്തിന് നന്ദി!" | avasānam avaLkkŭ santhōshamāyi. "daivatthinŭ nandi!" | The lost wallet: In the end she was happy. “Thank God!” |  |
